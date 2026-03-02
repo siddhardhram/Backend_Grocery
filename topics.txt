@@ -1,0 +1,8 @@
+packages
+express
+nodemon
+mongoose
+dotenv
+bcryptjs
+cors
+jwt
